@@ -1,4 +1,4 @@
-# Aek Service — Auto Air & Electrical Analytics (PDPA Demo)
+# Aek Service — Auto Air & Electrical Analytics
 
 A data analytics portfolio project simulating **500 automotive repair service records** (2025–2026) for an auto air conditioning and electrical repair shop. All records are synthetically generated in Python to comply with **PDPA** privacy standards while modeling realistic business operations.
 
