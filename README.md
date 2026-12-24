@@ -17,6 +17,11 @@ A data analytics portfolio project simulating **500 automotive repair service re
 * **[Simulated Dataset (CSV)](./aek_service_mock_500.csv)** — 500 synthetic repair job records spanning January 2025 to December 2026.
 * **[Data Generation Script (Python)](./generate_mock_data.py)** — Reproducible script (`random.seed(42)`) used to generate the PDPA-compliant mock dataset.
 
+## 🗄️ Raw Data Preview
+Sample raw data table (500 records, 23 columns) structured to replace paper logs and support profitability, warranty expiry, and repeat-visit tracking.
+
+![Raw Data Preview](./00_raw_data_preview.png)
+
 ## 📊 Dashboard Preview
 
 ### 1. Service Profitability
