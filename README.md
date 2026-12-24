@@ -22,6 +22,12 @@ To replace manual paper logging in real-world operations, I built a mobile-first
 
 > **Note on Data Scope:** The Web App screenshots showcase the actual production tool used for daily operations. For the **Excel Analytics Dashboard** below, the dataset was intentionally expanded using synthetic mock data (500 records, 23 columns) to comply with PDPA while demonstrating comparative analysis, insight generation, and problem-solving planning across various business scenarios.
 
+**Key Impact & Problem Solving:**
+- **Eliminated Paper-Based Issues:** Replaced fragile paper logs with structured digital storage on Google Sheets, preventing lost records and messy handwriting.
+- **Faster Customer Service:** Enabled instant lookup of vehicle repair history (by license plate, repair item, or car color), reducing check-in time for returning customers.
+- **Built-in Warranty & Pricing Clarity:** Logged exact service dates, mileage, and total prices to verify warranty eligibility accurately and minimize pricing disputes.
+- **Analytics-Ready Foundation:** Standardized real-time data collection at the shop so historical records can be seamlessly exported for future Excel/BI analysis.
+
 | Search Repair History | Log New Repair Job |
 | :---: | :---: |
 | ![Search UI](./06_webapp_search.png) | ![Form UI](./07_webapp_form.png) |
