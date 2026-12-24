@@ -17,6 +17,15 @@ A data analytics portfolio project simulating **500 automotive repair service re
 * **[Simulated Dataset (CSV)](./aek_service_mock_500.csv)** — 500 synthetic repair job records spanning January 2025 to December 2026.
 * **[Data Generation Script (Python)](./generate_mock_data.py)** — Reproducible script (`random.seed(42)`) used to generate the PDPA-compliant mock dataset.
 
+## 📱 Real-Time Data Collection Web App
+To replace manual paper logging in real-world operations, I built a mobile-first web app (Google Apps Script & Google Sheets) that is actively used at the shop for fast job entry and instant repair history lookup.
+
+> **Note on Data Scope:** The Web App screenshots showcase the actual production tool used for daily operations. For the **Excel Analytics Dashboard** below, the dataset was intentionally expanded using synthetic mock data (500 records, 23 columns) to comply with PDPA while demonstrating comparative analysis, insight generation, and problem-solving planning across various business scenarios.
+
+| Search Repair History | Log New Repair Job |
+| :---: | :---: |
+| ![Search UI](./06_webapp_search.png) | ![Form UI](./07_webapp_form.png) |
+
 ## 🗄️ Raw Data Preview
 Sample raw data table (500 records, 23 columns) structured to replace paper logs and support profitability, warranty expiry, and repeat-visit tracking.
 
